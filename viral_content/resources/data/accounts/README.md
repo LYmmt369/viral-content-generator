@@ -136,5 +136,5 @@ result = (PipelineBuilder()
 
 ## 更多信息
 
-- [账号配置指南](../../docs/账号配置指南.md)
-- [API文档](../../docs/API文档.md)
+- [账号配置指南](../../../../docs/账号配置指南.md)
+- [API文档](../../../../docs/API文档.md)

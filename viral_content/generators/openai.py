@@ -1,8 +1,8 @@
 """
 OpenAI GPT 生成器
 
-作者: Sunnyeung
-版本: 4.1.6
+作者: LYmmt369
+版本: 4.2.0
 许可: MIT License
 GitHub: https://github.com/LYmmt369/viral-content-generator
 """
@@ -20,7 +20,7 @@ class OpenAIGenerator(ContentGenerator):
     """OpenAI GPT生成器"""
 
     PLATFORM_NAME = "OpenAI"
-    DEFAULT_MODEL = "gpt-4o"
+    DEFAULT_MODEL = "gpt-6.2-sol"
 
     def _generation_options(self) -> dict:
         if self.config.system_prompt is not None:
