@@ -25,6 +25,9 @@ class RevisionResult:
     diff: str
 
 
+AI_LABELING_REMINDER = "发布前请按平台规则完成 AI 生成内容标识（见 docs/platform-compliance-2026.md）；标识是法定义务，最终声明选择归发布者。"
+
+
 def fingerprint(text: str) -> str:
     """Identify the exact UTF-8 manuscript, including its line endings and BOM."""
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
@@ -214,7 +217,7 @@ def main(
     parser = argparse.ArgumentParser(
         description="Draft from materials or make exact edits. No Skill routing or interactive questions."
     )
-    parser.add_argument("--version", action="version", version="%(prog)s 4.1.6")
+    parser.add_argument("--version", action="version", version="%(prog)s 4.2.0")
     commands = parser.add_subparsers(dest="command", required=True)
     identify = commands.add_parser("fingerprint", help="print the exact manuscript version")
     identify.add_argument("manuscript", type=Path)
@@ -291,7 +294,7 @@ def main(
                     args.output: content,
                     source_path: json.dumps(sources, ensure_ascii=False, indent=2) + "\n",
                 }
-                summary = {"output": str(args.output), "sources": str(source_path)}
+                summary = {"output": str(args.output), "sources": str(source_path), "ai_labeling_reminder": AI_LABELING_REMINDER}
             else:
                 receipt_path = args.output.with_name(args.output.name + ".receipt.json")
                 diff_path = args.output.with_name(args.output.name + ".diff")
@@ -309,6 +312,7 @@ def main(
                     "receipt": str(receipt_path),
                     "diff": str(diff_path),
                     "edits": len(result.receipt["edits"]),
+                    "ai_labeling_reminder": AI_LABELING_REMINDER,
                 }
             if _read_text(args.manuscript) != text:
                 raise RevisionError("source changed during the model request; no output was saved")

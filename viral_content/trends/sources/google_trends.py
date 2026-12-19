@@ -2,8 +2,8 @@
 Google Trends 热点来源
 v4.0 - 从 Google Trends 获取热点
 
-作者: Sunnyeung
-版本: 4.1.6
+作者: LYmmt369
+版本: 4.2.0
 许可: MIT License
 GitHub: https://github.com/LYmmt369/viral-content-generator
 """

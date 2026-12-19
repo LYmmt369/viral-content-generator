@@ -2,8 +2,8 @@
 参数验证模块
 v4.0 - 验证输入参数和配置
 
-作者: Sunnyeung
-版本: 4.1.6
+作者: LYmmt369
+版本: 4.2.0
 许可: MIT License
 GitHub: https://github.com/LYmmt369/viral-content-generator
 """
