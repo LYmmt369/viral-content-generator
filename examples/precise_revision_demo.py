@@ -24,7 +24,17 @@ ORIGINAL = """# 少改一点，文章更接近作者
 """
 
 
+def _force_utf8_stdio() -> None:
+    """Windows consoles default to a legacy codepage; our output is Chinese."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError):
+            pass
+
+
 def main():
+    _force_utf8_stdio()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()

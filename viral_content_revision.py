@@ -211,9 +211,19 @@ def _write_new_files(files: dict[Path, str], inputs: list[Path]) -> None:
         raise
 
 
+def _force_utf8_stdio() -> None:
+    """Windows consoles default to a legacy codepage; our output is Chinese."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError):
+            pass
+
+
 def main(
     argv: list[str] | None = None, *, generate: Callable[[str, str], str] | None = None
 ) -> int:
+    _force_utf8_stdio()
     parser = argparse.ArgumentParser(
         description="Draft from materials or make exact edits. No Skill routing or interactive questions."
     )

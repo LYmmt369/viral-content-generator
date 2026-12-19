@@ -21,7 +21,17 @@ DRAFT = """# 把每一次改稿的范围说清楚
 LONG_SENTENCE = "如果我们每次都把整篇文章从头到尾重新写一遍，就会让已经确认过的表达也跟着发生变化。"
 
 
+def _force_utf8_stdio() -> None:
+    """Windows consoles default to a legacy codepage; our output is Chinese."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError):
+            pass
+
+
 def main():
+    _force_utf8_stdio()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
