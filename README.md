@@ -82,6 +82,10 @@ python -m build --wheel
 
 MIT License。项目不承诺爆款、成交或自动事实核查。
 
+## 与 human-first-agent-writing 的分工
+
+本项目负责材料成稿、精准改稿与平台发布环节；[human-first-agent-writing](https://github.com/LYmmt369/human-first-agent-writing) 负责通用多角色写作工作流与 Human Voice 协议，把内容写清楚、写得像人。两者合规口径一致：如实呈现声明选项，建议按规则标识。
+
 ## 发布前合规
 
 生成稿件是待审核草案。AI 生成内容标识是法定义务：发布前按目标平台的声明选项如实标识（抖音「内容由 AI 生成」、小红书主动标识、YouTube/TikTok 逼真 AI 内容披露等），不要删除或隐匿生成标识。各平台路径、搬运与批量低质红线、广告披露和发布前清单见 [发布前合规](docs/platform-compliance-2026.md)。工具如实呈现声明选项并建议按规则标识，最终选择归发布者。

@@ -61,6 +61,10 @@ python -m build --wheel
 
 MIT License. No virality, sales, or automatic fact-checking is promised.
 
+## Division of labor with human-first-agent-writing
+
+This project covers turning source material into drafts, precise revision, and platform publishing. [human-first-agent-writing](https://github.com/LYmmt369/human-first-agent-writing) covers the general multi-role writing workflow and the Human Voice protocol. Both take the same compliance line: present declaration options honestly and recommend labeling by the rules.
+
 ## Pre-publish compliance
 
 Drafts are for review. AI-generated content labeling is a legal duty in China (since 2025-09-01) and required by major platforms for realistic AI content: complete each platform's declaration before publishing and never remove or conceal generation labels. See [platform compliance](docs/platform-compliance-2026.md) (Chinese). The tool presents declaration options honestly and recommends following the rules; the final choice belongs to the publisher.

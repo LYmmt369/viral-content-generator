@@ -491,7 +491,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 感谢所有为这个项目做出贡献的人！
 
-- [@Sunnyeung369](https://github.com/Sunnyeung369) - 核心开发
+- [@LYmmt369](https://github.com/LYmmt369) - 核心开发
 - 以及所有提供反馈和建议的用户
 
 ---

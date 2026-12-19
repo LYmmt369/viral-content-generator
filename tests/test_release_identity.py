@@ -30,8 +30,9 @@ def test_repository_has_no_rejected_identity_or_unprefixed_skill_name():
     rejected = (
         "\u5c0f\u8dc3" + "AI",
         "Step" + "Fun AI Team",
-        "github.com/Sunnyeung369/" + "viral-content-generator",
-        "github.com:Sunnyeung369/" + "viral-content-generator",
+        "github.com/Sunny" + "eung369/viral-content-generator",
+        "github.com:Sunny" + "eung369/viral-content-generator",
+        "Sunny" + "eung369",
     )
     failures = []
     for name in names:

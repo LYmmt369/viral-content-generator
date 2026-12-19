@@ -39,3 +39,7 @@ metadata:
 ## 发布前合规
 
 交付稿件时提醒发布者：AI 生成内容标识是法定义务，发布前按目标平台声明选项如实标识（见 docs/platform-compliance-2026.md），不删除或隐匿生成标识，不提供规避标识、搬运洗稿或批量低质起号的做法。最终声明选择归发布者。
+
+## 与 human-first-agent-writing 的分工
+
+本项目负责材料成稿、精准改稿与平台发布环节；[human-first-agent-writing](https://github.com/LYmmt369/human-first-agent-writing) 负责通用多角色写作工作流与 Human Voice 协议。两者合规口径一致：如实呈现声明选项，建议按规则标识。
