@@ -2,7 +2,7 @@
 name: LYmmt369-viral-article-generator
 description: 用用户提供的材料直接成稿，按明确改法局部修改已有稿件，输出差异并支持准确撤回。适用于文章、平台文案及稿件修订。
 metadata:
-  version: "4.1.6"
+  version: "4.2.0"
   author: LYmmt369
 ---
 
@@ -35,3 +35,7 @@ metadata:
 显式要求账号、产品或风格配置时，用 `viral-content --topic "主题" --account account.yaml --offer offer.yaml --style tech_explainer_global --platform wechat xiaohongshu --ai-platform openai --model YOUR_MODEL --output drafts/`。两个平台分别生成、检查和保存；本次请求全部通过后才写出文件。失败须如实说明，不把提示词交成成稿。
 
 环境缺少本项目 CLI 时，可以直接交付稿件与修改建议，但不要声称已执行程序核验或精确撤回。反馈计算只描述提交的数据，缺分母为未知，不能据少量自然发布记录宣布可靠性或因果。
+
+## 发布前合规
+
+交付稿件时提醒发布者：AI 生成内容标识是法定义务，发布前按目标平台声明选项如实标识（见 docs/platform-compliance-2026.md），不删除或隐匿生成标识，不提供规避标识、搬运洗稿或批量低质起号的做法。最终声明选择归发布者。

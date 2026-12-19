@@ -165,4 +165,4 @@ result = scorer.score_compliance(content, banned_topics_file="data/trends/banned
 ## 更多信息
 
 - [合规检查模板](../../prompts/compliance.md)
-- [API文档](../../docs/API文档.md)
+- [API文档](../../../../docs/API文档.md)

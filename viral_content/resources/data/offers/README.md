@@ -182,5 +182,5 @@ result = (PipelineBuilder()
 
 ## 更多信息
 
-- [API文档](../../docs/API文档.md)
-- [成交目标演示](../../examples/v4_conversion_demo.md)
+- [API文档](../../../../docs/API文档.md)
+- [成交目标演示](../../../../examples/v4_conversion_demo.md)
