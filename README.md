@@ -1,4 +1,4 @@
-# Viral Content Generator v4.1.6
+# Viral Content Generator v4.2.0
 
 **用自己的材料成稿，再按作者意图精准改好。**
 
@@ -24,7 +24,7 @@ pip install .
 
 设置所选服务的环境变量：OpenAI 使用 OPENAI_API_KEY，Claude 使用 ANTHROPIC_API_KEY，Gemini 使用 GOOGLE_API_KEY 或 GEMINI_API_KEY。也可使用项目专用的 VIRAL_API_KEY。密钥不写进命令参数、稿件或回执。
 
-以下命令中的 YOUR_MODEL 要替换为账号可用的模型标识。OpenAI 适配使用 Chat Completions 接口。也可通过 VIRAL_PROVIDER 和 VIRAL_MODEL 设置提供方与模型。
+以下命令中的 YOUR_MODEL 要替换为账号可用的模型标识。代码内默认模型（2026-12 核查：OpenAI `gpt-6.2-sol`、Claude `claude-sonnet-5-5`、Gemini `gemini-3.8-flash`）只是示例标识，模型会退役或改名，以账号可用为准。OpenAI 适配使用 Chat Completions 接口。也可通过 VIRAL_PROVIDER 和 VIRAL_MODEL 设置提供方与模型。
 
 ## 从材料成稿
 
@@ -81,6 +81,10 @@ python -m build --wheel
 [验收范围与方法](docs/v4.1-validation.md) · [当前路线](docs/v4.1-roadmap.md) · [旧规则演示](examples/local_demo.py) · [v4 文档](docs/v4.0_升级说明.md) · [引用信息](CITATION.cff) · [贡献指南](CONTRIBUTING.md)
 
 MIT License。项目不承诺爆款、成交或自动事实核查。
+
+## 发布前合规
+
+生成稿件是待审核草案。AI 生成内容标识是法定义务：发布前按目标平台的声明选项如实标识（抖音「内容由 AI 生成」、小红书主动标识、YouTube/TikTok 逼真 AI 内容披露等），不要删除或隐匿生成标识。各平台路径、搬运与批量低质红线、广告披露和发布前清单见 [发布前合规](docs/platform-compliance-2026.md)。工具如实呈现声明选项并建议按规则标识，最终选择归发布者。
 
 ## 配置与多平台
 

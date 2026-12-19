@@ -1,4 +1,4 @@
-# Viral Content Generator v4.1.6
+# Viral Content Generator v4.2.0
 
 **Draft from your own materials, then make exact, reversible edits.**
 
@@ -59,7 +59,11 @@ python -m build --wheel
 
 [Validation scope](docs/v4.1-validation.md) · [Roadmap](docs/v4.1-roadmap.md) · [Contributing](CONTRIBUTING.md) · [Citation](CITATION.cff)
 
-MIT License.
+MIT License. No virality, sales, or automatic fact-checking is promised.
+
+## Pre-publish compliance
+
+Drafts are for review. AI-generated content labeling is a legal duty in China (since 2025-09-01) and required by major platforms for realistic AI content: complete each platform's declaration before publishing and never remove or conceal generation labels. See [platform compliance](docs/platform-compliance-2026.md) (Chinese). The tool presents declaration options honestly and recommends following the rules; the final choice belongs to the publisher.
 
 ## Configured multi-platform generation
 

@@ -204,7 +204,7 @@ def gen(t,s,w):
 **好的示例：**
 - `user_guide.md`
 - `quick-start.md`
-- `skill_v3.0.md`
+- `skill_loader.py`
 
 **不好的示例：**
 - `file1.md`
