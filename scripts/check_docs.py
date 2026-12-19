@@ -13,7 +13,7 @@ def main() -> int:
     if errors:
         print("Outdated documentation tokens:", ", ".join(errors))
         return 1
-    required = ("examples/local_demo.py", "CHANGELOG.md", "CITATION.cff")
+    required = ("examples/local_demo.py", "CHANGELOG.md", "CITATION.cff", "docs/platform-compliance-2026.md")
     missing = [path for path in required if path not in text]
     if missing:
         print("Missing discoverability links:", ", ".join(missing))

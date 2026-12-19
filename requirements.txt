@@ -2,8 +2,8 @@
 # Viral content workflow
 
 # Core AI Libraries
-openai>=1.50.0             # OpenAI GPT API (gpt-4o support)
-anthropic>=0.40.0          # Claude API (claude-sonnet-4 support)
+openai>=1.50.0             # OpenAI API
+anthropic>=0.40.0          # Claude API
 google-genai>=1.0.0        # Gemini API (current Google Gen AI SDK)
 
 # Utilities
