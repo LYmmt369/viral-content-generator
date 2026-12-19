@@ -367,7 +367,17 @@ def parse_arguments():
     return args
 
 
+def _force_utf8_stdio() -> None:
+    """Windows consoles default to a legacy codepage; our output is Chinese."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError):
+            pass
+
+
 def main():
+    _force_utf8_stdio()
     """主函数"""
     args = parse_arguments()
     logging.basicConfig(

@@ -1,6 +1,7 @@
 """Validate a YAML account, offer, or style configuration before generation."""
 
 import argparse
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -34,7 +35,17 @@ def validate(path: Path, kind: str) -> list[str]:
     return errors
 
 
+def _force_utf8_stdio() -> None:
+    """Windows consoles default to a legacy codepage; our output is Chinese."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError):
+            pass
+
+
 def main() -> int:
+    _force_utf8_stdio()
     parser = argparse.ArgumentParser(description="Validate project YAML configuration")
     parser.add_argument("path", type=Path)
     parser.add_argument("--kind", choices=sorted(REQUIRED), required=True)

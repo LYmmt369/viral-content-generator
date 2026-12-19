@@ -2,10 +2,21 @@
 
 import argparse
 import re
+import sys
 from pathlib import Path
 
 
+def _force_utf8_stdio() -> None:
+    """Windows consoles default to a legacy codepage; our output is Chinese."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError):
+            pass
+
+
 def main() -> int:
+    _force_utf8_stdio()
     parser = argparse.ArgumentParser(description="Create a new style card template")
     parser.add_argument("id", help="lowercase style identifier, e.g. founder_story")
     parser.add_argument("--label", required=True)

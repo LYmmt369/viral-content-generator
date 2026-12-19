@@ -1,11 +1,22 @@
 """List available style card IDs from bundled YAML libraries."""
 
+import sys
 from pathlib import Path
 
 import yaml
 
 
+def _force_utf8_stdio() -> None:
+    """Windows consoles default to a legacy codepage; our output is Chinese."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError):
+            pass
+
+
 def main() -> int:
+    _force_utf8_stdio()
     root = Path(__file__).resolve().parents[1] / "data" / "styles"
     count = 0
     for path in sorted(root.glob("*.yaml")):
