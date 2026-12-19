@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -31,7 +32,10 @@ def test_importing_cli_does_not_create_a_log_file(tmp_path):
     result = subprocess.run(
         [sys.executable, "-c", "import viral_content_cli"],
         cwd=tmp_path,
-        env={"PYTHONPATH": str(root)},
+        # Inherit the parent environment: a bare env strips SYSTEMROOT and
+        # friends, which makes CPython 3.10 on Windows die during hash
+        # randomization init before any test code runs.
+        env={**os.environ, "PYTHONPATH": str(root)},
         capture_output=True,
         text=True,
         encoding="utf-8",
