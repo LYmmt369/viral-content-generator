@@ -2,14 +2,14 @@
 Viral Content Generator v4.0
 热点风格成交引擎
 
-作者: Sunnyeung
-版本: 4.1.6
+作者: LYmmt369
+版本: 4.2.0
 许可: MIT License
 GitHub: https://github.com/LYmmt369/viral-content-generator
 """
 
-__version__ = "4.1.6"
-__author__ = "Sunnyeung"
+__version__ = "4.2.0"
+__author__ = "LYmmt369"
 
 # 核心模块
 # 配置

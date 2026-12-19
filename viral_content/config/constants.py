@@ -1,8 +1,8 @@
 """
 常量定义
 
-作者: Sunnyeung
-版本: 4.1.6
+作者: LYmmt369
+版本: 4.2.0
 许可: MIT License
 GitHub: https://github.com/LYmmt369/viral-content-generator
 """
@@ -40,8 +40,8 @@ PLATFORM_NAMES = {
 
 # 平台默认模型
 PLATFORM_DEFAULT_MODELS = {
-    'openai': 'gpt-4o',
-    'claude': 'claude-sonnet-4-20250514',
+    'openai': 'gpt-6.2-sol',
+    'claude': 'claude-sonnet-5-5',
     'gemini': 'gemini-3.8-flash',
     'local': 'local-model'
 }

@@ -2,8 +2,8 @@
 设置加载模块
 v4.0 - 从YAML文件和环境变量加载配置
 
-作者: Sunnyeung
-版本: 4.1.6
+作者: LYmmt369
+版本: 4.2.0
 许可: MIT License
 GitHub: https://github.com/LYmmt369/viral-content-generator
 """
@@ -35,7 +35,7 @@ class Settings:
         # AI生成器配置
         "generator": {
             "provider": "openai",  # openai, claude, gemini
-            "model": "gpt-4o",
+            "model": "gpt-6.2-sol",
             "temperature": 0.7,
             "max_tokens": 2000,
             "timeout": 30,
