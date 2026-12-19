@@ -1,8 +1,8 @@
 """
 Claude 生成器
 
-作者: Sunnyeung
-版本: 4.1.6
+作者: LYmmt369
+版本: 4.2.0
 许可: MIT License
 GitHub: https://github.com/LYmmt369/viral-content-generator
 """
@@ -20,7 +20,7 @@ class ClaudeGenerator(ContentGenerator):
     """Claude生成器"""
 
     PLATFORM_NAME = "Claude"
-    DEFAULT_MODEL = "claude-sonnet-4-20250514"
+    DEFAULT_MODEL = "claude-sonnet-5-5"
 
     def _setup_client(self) -> None:
         try:
