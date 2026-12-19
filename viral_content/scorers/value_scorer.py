@@ -2,8 +2,8 @@
 价值感评分器
 v4.0 - 评估内容提供的价值感
 
-作者: Sunnyeung
-版本: 4.1.6
+作者: LYmmt369
+版本: 4.2.0
 许可: MIT License
 GitHub: https://github.com/LYmmt369/viral-content-generator
 """

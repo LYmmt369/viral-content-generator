@@ -2,8 +2,8 @@
 热点匹配评分器
 v4.0 - 评分热点与账号的匹配度
 
-作者: Sunnyeung
-版本: 4.1.6
+作者: LYmmt369
+版本: 4.2.0
 许可: MIT License
 GitHub: https://github.com/LYmmt369/viral-content-generator
 """
